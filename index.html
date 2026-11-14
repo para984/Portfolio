@@ -1,268 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#111">
-  <meta name="author" content="Pasi Rantanen">
-  <meta name="description" content="Portfolio of Pasi Rantanen - Developer and IT specialist">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F4F1EA" />
+    <meta name="author" content="Pasi Rantanen" />
+    <meta
+      name="description"
+      content="Pasi Rantanen — Junior Full-Stack Software Developer & ICT Specialist based in Tampere, Finland. Building structured web applications with React, Node.js, Express, PHP, and SQL."
+    />
+    <title>Pasi Rantanen — Software Developer &amp; Full-Stack Portfolio</title>
 
-  <title>Pasi Rantanen | Portfolio &amp; Projects</title>
+    <!-- Google Fonts: Instrument Serif (Editorial Display), Plus Jakarta Sans (Body), JetBrains Mono (Technical Ledger) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="effect.css">
-  <link rel="stylesheet" href="dark.css" media="(prefers-color-scheme: dark)">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Averia+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
-  <!-- Performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
-<link rel="shortcut icon" href="icons/favicon.svg" type="image/svg+xml">
-</head>
-
-<body>
-
-
-<script>
-  function toggleTheme() {
-    document.body.classList.toggle("dark");
-    const mode = document.body.classList.contains("dark") ? "dark" : "light";
-    localStorage.setItem("theme", mode);
-  }
-    
-// säilytä valinta
-  (function () {
-    const saved = localStorage.getItem("theme");
-    if (saved === "dark") {
-    document.body.classList.add("dark");
-    }
-  })();
-</script>
-
-<button type="button" class="theme-toggle" onclick="toggleTheme()">Dark mode</button>
-
-
-
-<!-- ##### Header ##### -->
-<header class="header">
-  <div class="header-content">
-    <span class="header-eyebrow">Portfolio &amp; Projects</span>
-    <h1>Pasi <span class="accent-name">Rantanen</span></h1>
-    
-    <p class="header-intro">
-      Junior Software Developer • IT Student • Problem Solver
-    </p>
-
-    <div class="header-tags">
-      <span>Web Design</span>
-      <span>Debugging</span>
-      <span>Customer service</span>
-      <span>Project planning</span>
-      <span>Web Development</span>
-    </div>
-  </div>
-</header>
-
-
-<main class="container">
-
-<!-- ##### Sidebar ##### -->
-  <aside class="sidebar">
-    <img src="img/profile_edges.PNG" alt="Profile image" class="profile-img" loading="lazy">
-
-    <section class="section">
-      <h2>PROFILE</h2>
-      <p>I am an aspiring IT professional with a strong interest in software development and technology. Currently expanding my skills through studies, I am focused on building practical knowledge and gaining hands-on experience in modern development tools and environments.</p>
-      <br>
-      <p>With a motivated and disciplined approach to learning, I am continuously developing my technical abilities and problem-solving skills. My goal is to transition into the IT field and contribute effectively as part of a development team after completing my studies.</p>
-    </section>
-
-    <section class="section">
-      <h2>SKILLS SUMMARY</h2>
-      <div class="skills">HTML/CSS - JavaScript - PHP - Python - SQL - Git - WordPress - Bootstrap</div>
-    </section>
-
-    <section class="section">
-      <h2>EDUCATION</h2>
-      <ul class="lang-list">
-        <li>Vocational qualification in information and communication technology</li>
-        <li>Self-learned ICT</li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <div class="sidebar-animation">
-        <pre class="code-lines">
-      <span>&lt;div&gt;</span>
-      <span>  function dev() {</span>
-      <span>    return "code";</span>
-      <span>  }</span>
-      <span>&lt;/div&gt;</span>
-        </pre>
-      </div>
-    </section>
-  
-  </aside>
-
-<!-- ##### Main content - Middle section ##### -->
-  <div class="maincontent">
-
-    <h2 class="intro">HI!</h2>
-    <span class="intro-text">
-      <p>Motivated IT student focused on software development and continuous learning. Building practical skills through hands-on projects and real-world problem solving.</p></span>
-
-    <section class="section">
-      <h2>WORK EXPERIENCE</h2>
-      <ul class="timeline">
-        <li>
-          <strong>2026-present</strong> — Your company here?
-          <p>Future job description in your company</p>
-        </li>
-        <li>
-          <strong>2008-2025</strong> — Construction industry
-          <p>Career in construction sites as a painter and supervisor</p>
-        </li>
-        <li>
-          <strong>2001-2007</strong> — Freelance projects
-          <p>Self-learning coding and website projects as freelance</p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2>PROJECTS</h2>
-
-      <ul class="timeline">
-        <li>
-          <p><strong>2026</strong> : <a href="https://www.tredu.fi/project/detect-2-0/" target="_blank"> Detect 2.0 Hackathon</a></p>
-          <p>AI-Driven Personalized Cognitive Support for Independent Living: A European Collaboration</p> 
-        </li>
-      </ul>
-<br>
-      <h4>Portfolio Projects</h4>
-      <p>A few main projects I've done over the years. My job was design, developement and administration. More codework can be found from Github.</p>
-
-      <div class="projects">
-        <div class="project-card" 
-          data-title="Tampereen Jalkapalloklubi" data-text="This project included everything from design to developement. HTML, CSS and PHP were used to create the website."
-          data-img="img/tjk.jpg" data-url="#">
-          <img src="img/tjk.jpg" alt="Projektikuva" title="Tampereen Jalkapalloklubi" loading="lazy">
-          <h3>TJK</h3>
-          <p>Website for the football club</p><div class="align-right">2006</div>
-        </div>
-
-        <div class="project-card" 
-          data-title="Kultaniitty" data-text="A small website for the care home with html and css. This project was one of my first and it was a great learning experience to create a functional website for a real client."
-          data-img="img/kultaniitty.jpg" data-url="#">
-          <img src="img/kultaniitty.jpg" alt="Projektikuva" title="Kultaniitty" loading="lazy">
-          <h3>Kultaniitty r.y.</h3>
-          <p>Website for the care home</p><div class="align-right">2006</div>
-        </div>
-
-        <div class="project-card" 
-          data-title="Assisted Relocation in Finland" data-text="Another small website for association. This project was a great opportunity to apply my web development skills and create a user-friendly website for the association's needs."
-          data-img="img/relocation.jpg" data-url="#">
-          <img src="img/relocation.jpg" alt="Projektikuva" title="Assisted Relocation in Finland" loading="lazy">
-          <h3>Relocation in Finland</h3>
-          <p>Website for small business</p><div class="align-right">2007</div>
-        </div>
-
-        <div class="project-card" 
-          data-title="Taipale" data-text="Refreshing my skills and learning new tools by creating a fictional website for a camp center. This project was a great way to practice modern web development techniques and create a visually appealing and functional website."
-          data-img="img/taipale.png" data-url="https://para984.github.io/taipale/">
-          <img src="img/taipale.png" alt="Projektikuva" title="Taipale" loading="lazy">
-          <h3>Leirikeskus Taipale</h3>
-          <p>A fictional website project.</p><div class="align-right">2025</div>
-        </div>
-
-        <div class="project-card" 
-          data-title="Bootstrap sivu" data-text="Learning Bootstrap framework by creating a fictional website. This project was a great way to practice using Bootstrap's grid system, components, and utilities to create a responsive and visually appealing website."
-          data-img="img/bootstrap.png" data-url="#">
-          <img src="img/bootstrap.png" alt="Projektikuva" title="Bootstrap sivu" loading="lazy">
-          <h3>Bootstrap page</h3>
-          <p>A fictional website project.</p><div class="align-right">2025</div>
-        </div>
-
-        <div class="project-card" 
-          data-title="MVC model" data-text="Learning MVC model by creating a fictional website. This project was a great way to practice using the MVC architecture to create a well-structured and maintainable web application connected to a database."
-          data-img="img/mvc-review-code.png" data-url="#">
-          <img src="img/mvc-review.png" alt="Projektikuva" title="MVC model" loading="lazy">
-          <h3>MVC model</h3>
-          <p>A fictional website project.</p><div class="align-right">2026</div>
-        </div>
-      </div>
-    </section>
-
-  </div>
-
-  <!-- Certificates -->
-  <section class="section sidebar">
-    <h2>Certificate</h2>
-    <div class="references">
-      <div class="ref">
-        <a href="https://www.credly.com/badges/c0f0abca-0426-4056-a71d-303d388f0812/public_url" target="_blank" rel="noopener noreferrer">
-          <img src="img/introduction-to-cybersecurity.png" alt="Cybersecurity certificate" title="Cybersecurity certificate" loading="lazy">
-        </a>
-      </div>
-
-      <div class="ref">
-        <a href="https://www.credly.com/badges/75a52cc8-e574-4df6-8f5d-e72c1e64c394/public_url" target="_blank" rel="noopener noreferrer">
-          <img src="img/linux-essentials.png" alt="Linux certificate" title="Linux certificate" loading="lazy">
-        </a>
-      </div>
-
-      <div class="ref">
-        <a href="https://www.credly.com/badges/28855f8d-9ba9-4bd1-b4c8-e8d6f3e86770/public_url" target="_blank" rel="noopener noreferrer">
-          <img src="img/it-customer-support-basics.png" alt="IT support certificate" title="IT support certificate" loading="lazy">
-        </a>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <span class="some-icons">
-    <a href="https://www.facebook.com/rantanen.pasi/" target="_blank" rel="noopener noreferrer">
-      <img src="icons/fb_icon.png" alt="Facebook" title="Facebook">
-    </a>
-    <a href="https://www.linkedin.com/in/pasi-rantanen-aa0148231/" target="_blank" rel="noopener noreferrer">
-      <img src="icons/li_icon.png" alt="LinkedIn" title="LinkedIn">
-    </a>
-    <a href="https://github.com/para984" target="_blank" rel="noopener noreferrer">
-      <img src="icons/github.png" alt="Github" title="Github">
-    </a>
-    <a href="https://www.instagram.com/pasirok" target="_blank" rel="noopener noreferrer">
-      <img src="icons/ig_icon.png" alt="Instagram" title="Instagram">
-    </a>
-    <a href="https://wa.me/+358405895766?text=Hello%20there!" target="_blank" rel="noopener noreferrer">
-      <img src="icons/wa_icon.png" alt="WhatsApp" title="WhatsApp">
-    </a>
-  </span>
-
-  <p>&copy; Pasi Rantanen 2026</p>
-  <a href="mailto:pasi.rantanen@edu.tampere.fi" class="contact-btn">Contact Me</a>
-</footer>
-
-
-
-<!-- PROJECT MODAL -->
-<div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
-  <div class="modal-overlay" data-close></div>
-
-  <div class="modal-content">
-    <button type="button" class="modal-close" aria-label="Close" data-close>&times;</button>
-
-    <img id="modalImage" src="" alt="">
-    <h3 id="modalTitle"></h3>
-    <p id="modalText"></p>
-    <a id="modalLink" class="contact-btn" href="#" target="_blank" rel="noopener noreferrer" hidden>Visit project &rarr;</a>
-  </div>
-</div>
-
-<script src="modal.js"></script>
-
-</body>
+    <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/index-SffxKVQx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CPNpATTS.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>
